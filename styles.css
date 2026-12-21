@@ -123,3 +123,6 @@ body.connected .auth-shell{display:none}
 .sync-bar:has([data-status="pending"]){background:#edf3fa;color:#255475}
 .sync-actions{display:flex;gap:7px;flex-wrap:wrap}.sync-actions .btn{padding:7px 10px;font-size:12px}
 [hidden]{display:none!important}
+
+/* Sezione Campionato */
+.standings-table{min-width:980px;font-variant-numeric:tabular-nums}.standings-table th,.standings-table td{padding:11px 13px}.ostia-highlight td{background:#d9f7e9!important;color:#064e3b;font-weight:750;border-top:2px solid #0b9a72;border-bottom:2px solid #0b9a72}.standings-table td:nth-child(2){min-width:240px}.standings-table td:not(:nth-child(2)){text-align:center}
